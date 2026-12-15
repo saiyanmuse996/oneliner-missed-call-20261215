@@ -1,27 +1,23 @@
-"""Missed the 9 AM Call: punctual, in last week's meeting."""
+"""One excuse for the missed 9 AM call, written to /output/entry.txt."""
 
-import os
+from pathlib import Path
 
-ENTRY = (
-    "Sorry — I clicked Join at 9, got 'waiting for host,' and "
-    "learned at 9:20 I'd been waiting in last week's meeting."
-)
-LIMIT = 120
+LINE = ("Sorry — I clicked Join at 9, got 'waiting for host,' and "
+        "learned at 9:20 I'd been waiting in last week's meeting.")
+assert 0 < len(LINE) <= 120, len(LINE)
 
 
-def main() -> None:
-    if not 1 <= len(ENTRY) <= LIMIT:
-        raise ValueError(f"entry is {len(ENTRY)} chars, gate is {LIMIT}")
-    target = "/output/entry.txt"
+def emit() -> Path:
+    folder = Path("/output")
     try:
-        os.makedirs("/output", exist_ok=True)
+        folder.mkdir(parents=True, exist_ok=True)
     except OSError:
-        os.makedirs("output", exist_ok=True)
-        target = "output/entry.txt"
-    with open(target, "w", encoding="utf-8") as fh:
-        fh.write(ENTRY + "\n")
-    print(f"wrote {len(ENTRY)}-char call excuse to {target}")
+        folder = Path("output")
+        folder.mkdir(parents=True, exist_ok=True)
+    target = folder / "entry.txt"
+    target.write_text(LINE + "\n", encoding="utf-8")
+    return target
 
 
 if __name__ == "__main__":
-    main()
+    print(f"{len(LINE)} chars ->", emit())
