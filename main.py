@@ -1,10 +1,10 @@
-"""Missed the 9 AM Call: wrong meeting, full confidence."""
+"""Missed the 9 AM Call: punctual, in last week's meeting."""
 
 import os
 
 ENTRY = (
-    "Sorry, I joined the wrong 9 a.m. call and nodded along for "
-    "ten minutes before someone asked who I was."
+    "Sorry — I clicked Join at 9, got 'waiting for host,' and "
+    "learned at 9:20 I'd been waiting in last week's meeting."
 )
 LIMIT = 120
 
