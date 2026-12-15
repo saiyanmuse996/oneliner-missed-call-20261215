@@ -1,23 +1,30 @@
-"""One excuse for the missed 9 AM call, written to /output/entry.txt."""
+"""Missed 9 AM call: the phone was in the freezer."""
 
-from pathlib import Path
+import os
 
-LINE = ("Sorry — I clicked Join at 9, got 'waiting for host,' and "
-        "learned at 9:20 I'd been waiting in last week's meeting.")
-assert 0 < len(LINE) <= 120, len(LINE)
+WHO = "my toddler"
+WHERE = "the freezer"
+FOUND = "still ringing beside the peas"
+
+LINE = (
+    f"Sorry I missed the 9 AM — {WHO} hid my phone in {WHERE}; "
+    f"I found it at 9:12, {FOUND}."
+)
 
 
-def emit() -> Path:
-    folder = Path("/output")
-    try:
-        folder.mkdir(parents=True, exist_ok=True)
-    except OSError:
-        folder = Path("output")
-        folder.mkdir(parents=True, exist_ok=True)
-    target = folder / "entry.txt"
-    target.write_text(LINE + "\n", encoding="utf-8")
-    return target
+def check(text: str) -> str:
+    assert 0 < len(text) <= 120, len(text)
+    return text
+
+
+def write_entry(text: str) -> str:
+    folder = "/output" if os.path.isdir("/output") else "output"
+    os.makedirs(folder, exist_ok=True)
+    path = os.path.join(folder, "entry.txt")
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(text + "\n")
+    return path
 
 
 if __name__ == "__main__":
-    print(f"{len(LINE)} chars ->", emit())
+    print(len(check(LINE)), write_entry(LINE))
