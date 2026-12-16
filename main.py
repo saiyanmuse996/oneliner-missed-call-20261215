@@ -1,18 +1,22 @@
-"""Missed 9 AM: the dog buried the evidence, proudly."""
+"""One-line excuse for missing the 9 AM call: the dog buried the phone."""
 
 import os
 
-LINE = ("Sorry I missed the 9 AM — my dog buried my phone; it surfaced "
-        "at 9:20, still ringing, beside a very proud hole.")
+ENTRY = (
+    "Sorry — my dog buried my phone in the garden at 8:58, "
+    "and I have only just dug up both the phone and the 9 AM call."
+)
 
 
-def main():
-    assert 0 < len(LINE) <= 120, len(LINE)
-    folder = "/output" if os.path.isdir("/output") else "output"
-    os.makedirs(folder, exist_ok=True)
-    with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-    print(len(LINE), LINE)
+def main() -> None:
+    assert 1 <= len(ENTRY) <= 120, len(ENTRY)
+    try:
+        os.makedirs("/output", exist_ok=True)
+        with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+            handle.write(ENTRY)
+    except OSError:
+        with open("entry.txt", "w", encoding="utf-8") as handle:
+            handle.write(ENTRY)
 
 
 if __name__ == "__main__":
