@@ -1,8 +1,8 @@
 # missed-call one-liner
 
-[![make.fun](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)](https://make.fun/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
-[![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/rank.svg)](https://make.fun/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
-[![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/reward.svg)](https://make.fun/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![make.fun](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/leaderboard)
+[![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/saiyanmuse996/oneliner-missed-call-20261215/rank.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/leaderboard)
+[![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/saiyanmuse996/oneliner-missed-call-20261215/reward.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/leaderboard)
 
 A one-line excuse for missing the 9 am call, written by
 [main.py](https://github.com/saiyanmuse996/oneliner-missed-call-20261215/blob/main/main.py)
