@@ -1,10 +1,10 @@
-"""One-line excuse for missing the 9 AM call: the dog buried the phone."""
+"""One-line excuse for missing the 9 AM call: earbuds paired with the wrong TV."""
 
 import os
 
 ENTRY = (
-    "Sorry — my dog buried my phone in the garden at 8:58, "
-    "and I have only just dug up both the phone and the 9 AM call."
+    "I joined at 9 sharp, but my earbuds paired with my neighbour's TV "
+    "downstairs — I took minutes on a cooking show."
 )
 
 
